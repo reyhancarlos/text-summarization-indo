@@ -10,36 +10,6 @@ Proyek ini bertujuan untuk menganalisis dan membandingkan performa dua pendekata
 
 Dataset yang digunakan berasal dari artikel berita Liputan6 yang telah memiliki ringkasan referensi (ground truth). Evaluasi performa dilakukan menggunakan metrik ROUGE.
 
-## Struktur Direktori
-text-summarization-indo/
-│
-├── data/
-│ └── liputan6/train/ # Dataset artikel dan ringkasan
-│
-├── eda/
-│ └── eda_analysis.py # Exploratory Data Analysis
-│
-├── models/
-│ ├── textrank_summarizer.py # Model extractive (TextRank)
-│ └── abstractive_summarizer.py# Model abstractive (Transformer)
-│
-├── evaluation/
-│ └── rouge_evaluation.py # Evaluasi ROUGE
-│
-├── demo/
-│ ├── input_article.txt # Contoh input demo
-│ ├── demo_extractive.py # Demo extractive summarization
-│ └── demo_abstractive.py # Demo abstractive summarization
-│
-├── results/
-│ ├── eda_statistics.csv
-│ ├── histogram_article_length.png
-│ ├── histogram_summary_length.png
-│ └── rouge_comparison.csv
-│
-└── README.md
-
-
 ---
 
 ## Dataset
