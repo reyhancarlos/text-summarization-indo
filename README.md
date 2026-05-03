@@ -1,3 +1,5 @@
+This project compares extractive (TextRank) and abstractive (Transformer mT5) approaches for Indonesian news text summarization using the Liputan6 dataset, evaluated with ROUGE metrics.
+
 # Analisis Performa Model Text Summarization pada Artikel Berita Online Berbahasa Indonesia
 Dataset Liputan6 merupakan dataset publik sehingga tidak disertakan secara langsung dalam folder pengumpulan. Dataset digunakan sebagai sumber data eksperimen dengan mengambil subset yang representatif. Dataset dapat diakses melalui: https://github.com/fajri91/sum_liputan6
 
